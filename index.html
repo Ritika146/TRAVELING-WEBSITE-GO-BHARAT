@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Guide India</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Explore India</h1>
+<p>Your Smart Travel Guide</p>
+</header>
+
+<section class="search-section">
+<input type="text" id="searchInput" placeholder="Search destination (Goa, Jaipur, Kolkata)">
+<button onclick="searchDestination()">Search</button>
+</section>
+
+<section id="filterButtons" class="filters hidden">
+<button onclick="filterResults('all')">All</button>
+<button onclick="filterResults('places')">Tourist Places</button>
+<button onclick="filterResults('hotels')">Hotels</button>
+<button onclick="filterResults('hidden')">Hidden Gems</button>
+</section>
+
+<section id="results"></section>
+
+<footer>
+<p>Travel Guide Project | FOR OUR BELOVED TOURIST WHO VISIT INDIA NAD MISS ALL THE HIDDEN GEMS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
